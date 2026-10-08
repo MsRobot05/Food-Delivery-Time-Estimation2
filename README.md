@@ -223,5 +223,6 @@ Conceived together with Shweta Pi, who also contributed the presentation. Implem
 
 ## 👤 Author
 
-Built by Ani (Shrestha Sengupta), MCA, MIT-WPU, Pune.
+Built by Ani (Shrestha Sengupta), 
+MIT-WPU, Pune.
 [GitHub: MsRobot05](https://github.com/MsRobot05)
